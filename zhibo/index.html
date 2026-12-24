@@ -1,0 +1,935 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>直播在线观看视频_高清赛事直播平台_热门直播回放平台</title>
+<meta name="description" content="直播在线观看视频平台，提供高清赛事、新闻发布、演出现场直播与精彩回放，支持多终端流畅观看，实时互动弹幕，随时回看不错过任何精彩瞬间。">
+<meta name="keywords" content="直播在线观看视频,高清赛事直播,直播回放,在线直播平台">
+<meta name="theme-color" content="#132a4d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="直播在线观看视频_高清赛事直播平台_热门直播回放平台">
+<meta property="og:description" content="直播在线观看视频平台，高清流畅多终端观看，支持弹幕互动与精彩回放。">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+:root{
+  --brand:#0f766e;
+  --brand-dark:#0b4f4a;
+  --brand-light:#e6f5f3;
+  --accent:#e2703a;
+  --accent-light:#fdf0e8;
+  --ink:#1c2a3a;
+  --ink-soft:#4a5b6d;
+  --line:#dfe7e8;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,60,58,.09);
+  --shadow-lg:0 14px 40px rgba(15,60,58,.16);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.3;margin:0 0 .5em}
+h1{font-size:clamp(1.7rem,1.2rem + 2.2vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,1.1rem + 1.2vw,1.9rem)}
+h3{font-size:clamp(1.05rem,.95rem + .5vw,1.25rem)}
+p{margin:0 0 1em}
+
+/* ===== 顶部导航 ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-weight:800;font-size:1.12rem;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;letter-spacing:.5px;
+}
+.logo-mark{
+  width:30px;height:30px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),#2aa198);
+  color:#fff;display:grid;place-items:center;font-size:.8rem;
+  box-shadow:0 3px 10px rgba(15,118,110,.35);flex:none;
+}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid #bfe0dc;
+  color:var(--brand-dark);font-size:.9rem;padding:.42rem .75rem;border-radius:9px;
+  cursor:pointer;font-weight:600;
+}
+.nav-toggle:hover{background:#d3eeea}
+.main-nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.42rem .78rem;border-radius:9px;
+  font-size:.93rem;color:var(--ink-soft);font-weight:600;transition:.2s;
+}
+.main-nav a:hover,.main-nav a.active{
+  background:var(--brand-light);color:var(--brand-dark);text-decoration:none;
+}
+.nav-cta{
+  background:var(--accent);color:#fff !important;padding:.45rem .95rem;border-radius:9px;
+  font-weight:700;box-shadow:0 4px 14px rgba(226,112,58,.32);
+}
+.nav-cta:hover{background:#cf5f2c;text-decoration:none}
+
+/* ===== 首屏 ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#0b3d43 0%,#0f766e 52%,#1d9a8b 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 22%,rgba(255,255,255,.14),transparent 58%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;max-width:1180px;margin:0 auto;
+  padding:clamp(2.2rem,6vw,4.6rem) 1.1rem clamp(2.4rem,5vw,4rem);
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center;
+}
+.badge{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;font-weight:600;margin-bottom:1rem;
+}
+.badge .dot{width:8px;height:8px;border-radius:50%;background:#ffd166;animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.8)}}
+.hero h1{color:#fff}
+.hero p.lead{font-size:1.03rem;color:#d8f0ec;max-width:52ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.68rem 1.25rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  cursor:pointer;border:none;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(226,112,58,.39)}
+.btn-primary:hover{background:#cf5f2c;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.25);transform:translateY(-2px);text-decoration:none}
+
+.player-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.26);
+  border-radius:18px;padding:.9rem;backdrop-filter:blur(6px);
+  box-shadow:var(--shadow-lg);
+}
+.player-frame{
+  position:relative;border-radius:12px;overflow:hidden;background:#062b30;
+  aspect-ratio:16/9;
+}
+.player-frame img{width:100%;height:100%;object-fit:cover;opacity:.9}
+.player-play{
+  position:absolute;inset:0;display:grid;place-items:center;
+}
+.player-play button{
+  width:66px;height:66px;border-radius:50%;border:none;cursor:pointer;
+  background:rgba(255,255,255,.92);color:var(--brand-dark);font-size:1.25rem;
+  display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.3);
+  transition:transform .2s,background .2s;
+}
+.player-play button:hover{transform:scale(1.08);background:#fff}
+.player-meta{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:.65rem .35rem 0;font-size:.85rem;color:#d9efeb;gap:.6rem;
+}
+.live-tag{
+  background:#e63946;color:#fff;font-size:.72rem;font-weight:700;
+  padding:.12rem .5rem;border-radius:6px;letter-spacing:.5px;
+}
+
+/* ===== 通用区块 ===== */
+section{padding:clamp(2.2rem,5vw,3.8rem) 1.1rem}
+.container{max-width:1180px;margin:0 auto}
+.section-head{max-width:760px;margin-bottom:1.6rem}
+.section-head .kicker{
+  color:var(--brand);font-weight:700;font-size:.82rem;letter-spacing:2px;
+  text-transform:uppercase;margin-bottom:.4rem;display:block;
+}
+.section-head p{color:var(--ink-soft)}
+
+/* ===== 数据条 ===== */
+.stats{
+  background:var(--card);border-block:1px solid var(--line);
+}
+.stats-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+}
+.stat{
+  text-align:center;padding:1.15rem .6rem;border-radius:var(--radius);
+  background:var(--brand-light);transition:.22s;
+}
+.stat:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.stat strong{display:block;font-size:clamp(1.4rem,1.1rem + 1vw,1.95rem);color:var(--brand-dark)}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+
+/* ===== 直播卡片区 ===== */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem;align-items:center;
+}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+  padding:.4rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(15,118,110,.28)}
+.chip.active:hover{color:#fff}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .35rem .3rem .9rem;
+}
+.search-box input{
+  border:none;background:transparent;font-size:.9rem;font-family:inherit;
+  color:var(--ink);width:min(190px,42vw);outline:none;
+}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.32rem .85rem;font-size:.85rem;font-weight:700;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-dark)}
+
+.cards{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:1.25rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#bfe0dc}
+.card-thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#0b3d43}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.card-thumb .tag{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(6,43,48,.82);
+  color:#fff;font-size:.72rem;font-weight:700;padding:.16rem .55rem;border-radius:7px;
+}
+.card-thumb .tag.live{background:#e63946}
+.card-thumb .dur{
+  position:absolute;bottom:.6rem;right:.6rem;background:rgba(6,43,48,.82);
+  color:#fff;font-size:.72rem;padding:.12rem .45rem;border-radius:6px;
+}
+.card-body{padding:.95rem 1rem 1.05rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem}
+.card-body p{margin:0;font-size:.88rem;color:var(--ink-soft);flex:1}
+.card-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:.5rem;
+  border-top:1px dashed var(--line);padding-top:.65rem;margin-top:.2rem;
+}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.32rem;background:var(--accent-light);
+  border:1px solid #f0d3c1;color:#b8522a;border-radius:999px;padding:.28rem .7rem;
+  font-size:.82rem;font-weight:700;cursor:pointer;transition:.2s;
+}
+.like-btn:hover{background:#fae3d5}
+.like-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.fav-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .7rem;font-size:.82rem;font-weight:700;color:var(--ink-soft);
+  cursor:pointer;transition:.2s;
+}
+.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.fav-btn.faved{background:var(--brand-light);border-color:#a5d5ce;color:var(--brand-dark)}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);
+  padding:2rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* ===== 页内锚点区块通用 ===== */
+.alt-bg{background:#eef7f5}
+
+/* ===== 双栏内容 ===== */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;align-items:start}
+.duo-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.duo-media img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.list-check{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+.list-check li{
+  display:flex;gap:.6rem;align-items:flex-start;font-size:.94rem;color:var(--ink-soft);
+}
+.list-check li::before{
+  content:"✓";flex:none;width:22px;height:22px;border-radius:50%;
+  background:var(--brand);color:#fff;font-size:.75rem;font-weight:700;
+  display:grid;place-items:center;margin-top:.18rem;
+}
+
+/* ===== 流程/指南三栏 ===== */
+.guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.guide{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;transition:.22s;
+}
+.guide:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfe0dc}
+.guide .num{
+  font-size:.8rem;font-weight:800;color:var(--brand);letter-spacing:1px;
+  display:block;margin-bottom:.55rem;
+}
+.guide h3{margin:0 0 .45rem;font-size:1.05rem}
+.guide p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* ===== 时间轴 ===== */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid #cfe4e0;display:grid;gap:1.2rem}
+.timeline-item{position:relative}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.99rem;top:.5rem;width:12px;height:12px;
+  border-radius:50%;background:var(--brand);border:2px solid #fff;
+  box-shadow:0 0 0 2px #cfe4e0;
+}
+.timeline-item time{font-size:.82rem;font-weight:700;color:var(--brand);display:block}
+.timeline-item h3{margin:.2rem 0 .35rem;font-size:1rem}
+.timeline-item p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* ===== FAQ ===== */
+.faq-list{display:grid;gap:.8rem;max-width:880px}
+.faq{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+}
+.faq summary{
+  list-style:none;cursor:pointer;padding:1rem 1.15rem;font-weight:700;font-size:.98rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:.2s;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";font-size:1.25rem;color:var(--brand);font-weight:700;flex:none;transition:transform .22s;
+}
+.faq[open] summary::after{transform:rotate(45deg)}
+.faq summary:hover{background:var(--brand-light)}
+.faq .faq-body{padding:0 1.15rem 1.05rem;font-size:.92rem;color:var(--ink-soft)}
+
+/* ===== 悬浮工具条 ===== */
+.float-tools{
+  position:fixed;right:1rem;bottom:1.1rem;z-index:70;display:flex;flex-direction:column;gap:.5rem;
+}
+.float-tools button{
+  width:46px;height:46px;border-radius:13px;border:1px solid var(--line);
+  background:#fff;color:var(--brand-dark);cursor:pointer;font-size:.85rem;font-weight:700;
+  box-shadow:var(--shadow);transition:.2s;display:grid;place-items:center;
+}
+.float-tools button:hover{background:var(--brand-light);transform:translateY(-2px)}
+#backTop{opacity:0;pointer-events:none;transition:opacity .25s}
+#backTop.show{opacity:1;pointer-events:auto}
+
+/* ===== Toast ===== */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#12323a;color:#fff;padding:.65rem 1.15rem;border-radius:11px;
+  font-size:.88rem;font-weight:600;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:.28s;z-index:90;max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== 页脚 ===== */
+.site-footer{background:#0b3d43;color:#c3e2dd;padding:2.6rem 1.1rem 1.6rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;max-width:1180px;margin:0 auto}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.88rem}
+.site-footer a{color:#c3e2dd}
+.site-footer a:hover{color:#fff}
+.footer-about p{font-size:.88rem;color:#9dc9c3;max-width:40ch}
+.footer-bottom{
+  max-width:1180px;margin:1.9rem auto 0;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.14);
+  font-size:.82rem;color:#8fbdb7;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .player-card{max-width:620px}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .duo{grid-template-columns:1fr}
+  .guide-grid{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem .9rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.25rem}
+  .main-nav a{padding:.62rem .8rem;font-size:.96rem}
+  .nav-cta{text-align:center;margin-top:.35rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .footer-grid{grid-template-columns:1fr;gap:1.3rem}
+  .float-tools{right:.7rem;bottom:.8rem}
+}
+@media (max-width:480px){
+  .stats-grid{grid-template-columns:1fr 1fr;gap:.7rem}
+  .hero-actions .btn{flex:1;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"直播在线观看视频",
+      "url":"https://www.example.com/",
+      "inLanguage":"zh-CN",
+      "description":"直播在线观看视频平台，提供高清赛事、新闻发布、演出现场直播与精彩回放。"
+    },
+    {
+      "@type":"Organization",
+      "name":"直播在线观看视频",
+      "url":"https://www.example.com/",
+      "slogan":"高清流畅，随时回看",
+      "foundingDate":"2019-06-18"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"观看直播需要安装客户端吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"不需要。打开浏览器即可直接观看直播在线观看视频内容，手机、平板与电脑均可使用。"}
+        },
+        {
+          "@type":"Question",
+          "name":"错过直播还能回看吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"大多数场次在直播结束后会自动生成高清回放，可在回放列表中继续观看。"}
+        },
+        {
+          "@type":"Question",
+          "name":"画质卡顿如何调整？",
+          "acceptedAnswer":{"@type":"Answer","text":"可在播放器右下角切换清晰度，系统会根据网络状况自动适配至流畅、标清或高清档位。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="logo" href="#top" aria-label="直播在线观看视频 首页">
+      <span class="logo-mark" aria-hidden="true">播</span>
+      <span>直播在线观看视频</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#live" class="active">今日直播</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#timeline">最新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#live" class="nav-cta">立即进入直播</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="badge"><span class="dot" aria-hidden="true"></span>正在直播 · 12 个频道在线</span>
+        <h1 id="heroTitle">直播在线观看视频，高清流畅随时随地看</h1>
+        <p class="lead">从赛事对决到发布会现场，从演出舞台到户外风光，直播在线观看视频平台把实时画面送到你的屏幕前。多线路智能切换，弱网也能稳住画面，精彩一帧不漏。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#live">进入今日直播</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+      </div>
+      <div class="player-card">
+        <div class="player-frame">
+          <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=900&q=70" alt="直播在线观看视频播放器正在播放城市夜景现场直播画面" loading="eager">
+          <div class="player-play">
+            <button type="button" id="heroPlay" aria-label="播放当前推荐直播">
+              <span aria-hidden="true">▶</span>
+            </button>
+          </div>
+        </div>
+        <div class="player-meta">
+          <span><span class="live-tag">LIVE</span> 江城之夜 · 城市灯光秀</span>
+          <span id="viewCount">观看 8,462</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section class="stats" aria-label="平台数据概览">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat"><strong>320+</strong><span>常年在线频道</span></div>
+        <div class="stat"><strong>4K/60fps</strong><span>最高清晰度支持</span></div>
+        <div class="stat"><strong>98.6%</strong><span>直播流畅率</span></div>
+        <div class="stat"><strong>7×24h</strong><span>全天候技术支持</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 直播列表 -->
+  <section id="live" aria-labelledby="liveTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Live Now</span>
+        <h2 id="liveTitle">今日直播在线观看视频推荐</h2>
+        <p>按兴趣筛选你想看的场次，点击卡片可查看详情。所有直播均支持清晰度切换，直播结束后自动生成回放。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="直播分类筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="sports">赛事</button>
+        <button class="chip" data-filter="show">演出</button>
+        <button class="chip" data-filter="news">资讯</button>
+        <button class="chip" data-filter="outdoor">户外</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索频道或关键词" aria-label="搜索直播频道">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-cat="sports" data-title="春季篮球联赛总决赛 第二场">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=640&q=70" alt="春季篮球联赛总决赛直播画面中球员突破上篮" loading="lazy">
+            <span class="tag live">直播中</span>
+            <span class="dur">第 3 节</span>
+          </div>
+          <div class="card-body">
+            <h3>春季篮球联赛总决赛 · 第二场</h3>
+            <p>南岸队主场迎战北辰队，双方系列赛 1:1 打平，本场将决定赛点归属，多机位慢放回看清每个关键球。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="4628"><span aria-hidden="true">♥</span><span class="num">4628</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="show" data-title="仲夏音乐节 主舞台">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=640&q=70" alt="仲夏音乐节主舞台演出直播中观众挥舞荧光棒" loading="lazy">
+            <span class="tag live">直播中</span>
+            <span class="dur">第 2 小时</span>
+          </div>
+          <div class="card-body">
+            <h3>仲夏音乐节 · 主舞台全程</h3>
+            <p>六组乐队轮番登场，现场声场由专业团队调校，远程观看也能感受到鼓点落地的分量。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="3812"><span aria-hidden="true">♥</span><span class="num">3812</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="news" data-title="城市建设发布会现场">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1591115765373-5207764f72e7?auto=format&fit=crop&w=640&q=70" alt="城市建设发布会直播现场记者举着相机记录" loading="lazy">
+            <span class="tag">预告 20:00</span>
+            <span class="dur">约 90 分钟</span>
+          </div>
+          <div class="card-body">
+            <h3>城市建设发布会 · 现场直击</h3>
+            <p>东区交通枢纽规划方案首次公开，直播同步提供字幕与要点摘要，方便随时暂停查看。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="1265"><span aria-hidden="true">♥</span><span class="num">1265</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="outdoor" data-title="海岸线日出 慢直播">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=640&q=70" alt="海岸线日出慢直播画面中海面泛起金色波光" loading="lazy">
+            <span class="tag live">直播中</span>
+            <span class="dur">不间断</span>
+          </div>
+          <div class="card-body">
+            <h3>海岸线日出 · 24 小时慢直播</h3>
+            <p>固定机位记录潮汐与日出，适合作为工作背景音，画面每 30 秒刷新一次延时片段。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="2974"><span aria-hidden="true">♥</span><span class="num">2974</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sports" data-title="城市马拉松 全程跟拍">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1508700929628-666bc8bd84ea?auto=format&fit=crop&w=640&q=70" alt="城市马拉松直播画面中跑者沿赛道前进" loading="lazy">
+            <span class="tag">回放</span>
+            <span class="dur">3:12:40</span>
+          </div>
+          <div class="card-body">
+            <h3>城市马拉松 · 全程跟拍回放</h3>
+            <p>跟随领先集团穿越十二个街区，沿途补给点与观众助威声完整收录，适合赛后复盘配速。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="1847"><span aria-hidden="true">♥</span><span class="num">1847</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="show" data-title="非遗展演 现场">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&w=640&q=70" alt="非遗展演直播现场表演者身着传统服饰" loading="lazy">
+            <span class="tag">回放</span>
+            <span class="dur">58:20</span>
+          </div>
+          <div class="card-body">
+            <h3>非遗展演 · 传统技艺现场</h3>
+            <p>从织造到漆器，六位传承人同台展示，镜头贴近手部动作，细节清晰可见。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="1093"><span aria-hidden="true">♥</span><span class="num">1093</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观看指南 双栏 -->
+  <section id="guide" class="alt-bg" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Watch Guide</span>
+        <h2 id="guideTitle">直播在线观看视频的正确打开方式</h2>
+        <p>从进入直播间到调节画质，几个小习惯能让观看体验明显提升。</p>
+      </div>
+
+      <div class="duo">
+        <div class="duo-media">
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="用户在家中使用平板电脑观看直播在线观看视频的场景" loading="lazy">
+        </div>
+        <div>
+          <h3>先认清自己的网络类型</h3>
+          <p>直播在线观看视频对带宽的要求并不苛刻，稳定比速度更重要。家庭宽带建议使用有线连接观看高清档位，移动网络则优先选择自动适配，避免频繁缓冲打断节奏。</p>
+          <ul class="list-check">
+            <li>自动模式会根据实时网速切换清晰度，适合绝大多数场景</li>
+            <li>公共 Wi-Fi 下建议手动降至标清，减少与他人争抢带宽</li>
+            <li>观看前关闭后台下载任务，可显著降低卡顿概率</li>
+            <li>投屏到电视时保持同一局域网，延迟通常可控制在两秒内</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="guide-grid" style="margin-top:2rem">
+        <div class="guide">
+          <span class="num">STEP 01</span>
+          <h3>找到想看的场次</h3>
+          <p>在今日直播列表中按赛事、演出、资讯、户外四类筛选，也可以用搜索框直接输入频道名称。列表每十五分钟刷新一次，新开播的场次会置顶显示。</p>
+        </div>
+        <div class="guide">
+          <span class="num">STEP 02</span>
+          <h3>调整画质与声音</h3>
+          <p>播放器右下角可切换流畅、标清、高清与超清四档。若在不同房间切换设备，建议先暂停再继续，避免两个终端同时占用同一直播线路。</p>
+        </div>
+        <div class="guide">
+          <span class="num">STEP 03</span>
+          <h3>回看与收藏</h3>
+          <p>点击卡片上的收藏按钮即可把场次加入个人列表，直播结束后回放自动生成，收藏的场次会优先出现在列表顶部。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最新动态 时间轴 -->
+  <section id="timeline" aria-labelledby="timelineTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">News</span>
+        <h2 id="timelineTitle">直播在线观看视频平台最新动态</h2>
+        <p>平台升级、频道上新与活动预告，都在这里同步更新。</p>
+      </div>
+
+      <ol class="timeline">
+        <li class="timeline-item">
+          <time datetime="2026-12-20">2026 年 12 月 20 日</time>
+          <h3>新增 12 个户外慢直播机位</h3>
+          <p>覆盖海岸线、山谷云海与城市天际线三类场景，全部采用固定机位长时间记录，画面刷新延迟控制在两秒以内。</p>
+        </li>
+        <li class="timeline-item">
+          <time datetime="2026-12-14">2026 年 12 月 14 日</time>
+          <h3>播放器清晰度切换提速</h3>
+          <p>重新设计了码率自适应逻辑，弱网环境下从高清降到标清的平均耗时缩短至 0.8 秒，直播在线观看视频过程中的画面跳变明显减少。</p>
+        </li>
+        <li class="timeline-item">
+          <time datetime="2026-12-05">2026 年 12 月 5 日</time>
+          <h3>赛事回放支持章节定位</h3>
+          <p>长时长的比赛回放现在会自动生成关键节点标记，可以直接跳到某一节或某个进球时刻，省去来回拖动进度条的时间。</p>
+        </li>
+        <li class="timeline-item">
+          <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+          <h3>夜间场次增加字幕摘要</h3>
+          <p>针对发布会与访谈类直播，系统会在直播结束后生成文字要点，方便错过直播的观众快速了解内容。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于直播在线观看视频的常见问题</h2>
+        <p>观看前先看这几条，大部分疑问都能在这里找到答案。</p>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>观看直播需要安装客户端吗？</summary>
+          <div class="faq-body">不需要。打开浏览器即可直接观看直播在线观看视频内容，手机、平板与电脑均使用同一套页面，界面会自动适配屏幕宽度，横屏观看时画面会更舒展。</div>
+        </details>
+        <details class="faq">
+          <summary>错过直播还能回看吗？</summary>
+          <div class="faq-body">大多数场次在直播结束后会自动生成高清回放，并保留在列表中，标记为“回放”。收藏过的场次回放会优先排在最前面，方便你第二天继续观看。</div>
+        </details>
+        <details class="faq">
+          <summary>画质卡顿如何调整？</summary>
+          <div class="faq-body">在播放器右下角切换清晰度即可。系统默认使用自动模式，会根据网络状况在流畅、标清、高清之间切换；如果长时间停留在同一档位仍感不适，可手动锁定较低档位。</div>
+        </details>
+        <details class="faq">
+          <summary>同时能在几台设备上观看？</summary>
+          <div class="faq-body">同一账号可同时在两台设备上观看不同场次。若两台设备打开同一直播，建议关掉其中一台，以免占用同一线路造成画面不同步。</div>
+        </details>
+        <details class="faq">
+          <summary>直播画面有延迟怎么办？</summary>
+          <div class="faq-body">直播链路本身存在数秒延迟，属于正常现象。可以在播放器内选择“低延迟模式”，代价是偶尔会出现短暂缓冲，适合对时间同步要求较高的场景。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-about">
+      <h3>直播在线观看视频</h3>
+      <p>专注高清赛事、演出现场与资讯发布会的实时观看，多线路冗余保障画面稳定，直播结束可随时回看。</p>
+    </div>
+    <div>
+      <h3>站内导航</h3>
+      <ul>
+        <li><a href="#live">今日直播</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#timeline">最新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>热门频道</h3>
+      <ul>
+        <li><a href="#live">赛事直播在线观看</a></li>
+        <li><a href="#live">演出现场直播回放</a></li>
+        <li><a href="#live">发布会现场直播</a></li>
+        <li><a href="#live">户外慢直播</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 直播在线观看视频 · 保留所有权利</span>
+    <span>高清流畅 · 多终端适配 · 随时回看</span>
+  </div>
+</footer>
+
+<div class="float-tools" aria-hidden="false">
+  <button type="button" id="copyLink" aria-label="复制当前页面链接">链接</button>
+  <button type="button" id="backTop" aria-label="回到页面顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单';
+      }
+      mainNav.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      if(!a.classList.contains('nav-cta')) a.classList.add('active');
+    });
+  });
+
+  /* 分类筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = null;
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all') || card.dataset.cat === currentFilter;
+      var title = (card.dataset.title || '').toLowerCase();
+      var body = (card.textContent || '').toLowerCase();
+      var kwOk = !kw || title.indexOf(kw) !== -1 || body.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      if(!emptyTip){
+        emptyTip = document.createElement('div');
+        emptyTip.className = 'empty-tip';
+        emptyTip.textContent = '没有找到匹配的直播场次，换个关键词再试试。';
+        document.getElementById('cardGrid').appendChild(emptyTip);
+      }
+    }else if(emptyTip){
+      emptyTip.remove();
+      emptyTip = null;
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.like, 10);
+      var numEl = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      var cur = parseInt(numEl.textContent.replace(/[^0-9]/g,''), 10) || base;
+      numEl.textContent = liked ? cur + 1 : Math.max(base, cur - 1);
+      if(liked) showToast('已为这场直播点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.textContent = faved ? '已收藏' : '收藏';
+      showToast(faved ? '已加入收藏，直播结束后可在此查看回放' : '已取消收藏');
+    });
+  });
+
+  /* 首屏播放按钮 */
+  var heroPlay = document.getElementById('heroPlay');
+  var viewCount = document.getElementById('viewCount');
+  var playing = false;
+  heroPlay.addEventListener('click', function(){
+    playing = !playing;
+    heroPlay.querySelector('span').textContent = playing ? '❚❚' : '▶';
+    showToast(playing ? '正在播放：江城之夜城市灯光秀' : '已暂停播放');
+    if(playing){
+      var base = 8462;
+      viewCount.textContent = '观看 ' + (base + 1).toLocaleString('en-US');
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制到剪贴板'); }, function(){ fallbackCopy(url); });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{
+      document.execCommand('copy');
+      showToast('页面链接已复制到剪贴板');
+    }catch(err){
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+    ta.remove();
+  }
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮跟随滚动 */
+  var sections = ['live','guide','timeline','faq'].map(function(id){
+    return {id:id, el:document.getElementById(id)};
+  }).filter(function(s){ return s.el; });
+
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          mainNav.querySelectorAll('a').forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s.el); });
+  }
+})();
+</script>
+</body>
+</html>
