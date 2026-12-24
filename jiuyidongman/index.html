@@ -1,0 +1,1088 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九一动漫网站官网首页_九一动漫在线追番_国产动漫新番资讯</title>
+<meta name="description" content="九一动漫网站官网首页，聚合国产动漫新番、经典日漫、国创番剧在线观看与更新日历，提供清晰番剧排行、深度点评与追番社区交流。">
+<meta name="keywords" content="九一动漫,动漫网站,在线追番,国产动漫,新番日历">
+<meta name="theme-color" content="#1d1b3a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#5b4bff;
+  --primary-dark:#3f33c4;
+  --accent:#ff6b9d;
+  --accent-soft:#ffe6ef;
+  --ink:#1d1b3a;
+  --ink-2:#3a3860;
+  --muted:#6b6a8a;
+  --bg:#f6f5ff;
+  --bg-2:#ffffff;
+  --line:#e3e1f5;
+  --shadow:0 10px 30px rgba(91,75,255,.10);
+  --shadow-hover:0 18px 44px rgba(91,75,255,.20);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-dark);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,3vw,2.1rem)}
+h3{font-size:clamp(1.1rem,2vw,1.3rem)}
+p{margin:0 0 1em}
+ul{padding-left:1.2em}
+.container{width:min(1200px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,245,255,.86);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+  transition:box-shadow .25s ease;
+}
+.site-header.scrolled{box-shadow:0 6px 24px rgba(29,27,58,.08)}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  color:var(--ink);
+}
+.logo:hover{text-decoration:none;color:var(--primary-dark)}
+.logo-mark{
+  width:2.3rem;height:2.3rem;border-radius:12px;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  color:#fff;display:grid;place-items:center;
+  font-size:1rem;font-weight:800;box-shadow:var(--shadow);
+}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.5rem .8rem;cursor:pointer;color:var(--ink);
+  font-size:1.1rem;line-height:1;
+}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .85rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s ease,color .2s ease,transform .2s ease;
+}
+.main-nav a:hover,.main-nav a:focus{background:#fff;color:var(--primary-dark);text-decoration:none;transform:translateY(-1px)}
+.main-nav a[aria-current="page"]{background:var(--primary);color:#fff}
+.header-cta{
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  color:#fff;border:none;border-radius:999px;padding:.6rem 1.1rem;
+  font-weight:700;cursor:pointer;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.header-cta:hover{transform:translateY(-2px);box-shadow:var(--shadow-hover)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 460px at 15% -10%,rgba(91,75,255,.20),transparent 60%),
+    radial-gradient(760px 420px at 90% 0%,rgba(255,107,157,.22),transparent 62%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  padding:clamp(2.2rem,5vw,4rem) 0 clamp(2rem,4vw,3rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.1fr .9fr;
+  gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.35rem .9rem;font-size:.85rem;font-weight:700;color:var(--primary-dark);
+  box-shadow:var(--shadow);margin-bottom:1rem;
+}
+.hero-badge .dot{width:.5rem;height:.5rem;border-radius:50%;background:var(--accent);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.8)}}
+.hero h1{
+  font-size:clamp(1.9rem,4.6vw,3rem);
+  font-weight:800;letter-spacing:.5px;margin-bottom:.7rem;
+}
+.hero h1 span{color:var(--primary)}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-2);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  border-radius:999px;padding:.75rem 1.5rem;font-weight:700;font-size:.98rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .2s ease,box-shadow .2s ease,background .2s ease,color .2s ease;
+  display:inline-flex;align-items:center;gap:.45rem;
+}
+.btn-primary{background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:var(--shadow-hover);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--primary);color:var(--primary-dark);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.6rem}
+.stat{min-width:96px}
+.stat b{display:block;font-size:1.5rem;color:var(--primary-dark);font-weight:800}
+.stat small{color:var(--muted);font-size:.85rem}
+.hero-card{
+  background:#fff;border-radius:24px;box-shadow:var(--shadow);
+  padding:.9rem;border:1px solid var(--line);
+  transform:rotate(1.2deg);
+  transition:transform .35s ease,box-shadow .35s ease;
+}
+.hero-card:hover{transform:rotate(0deg) translateY(-4px);box-shadow:var(--shadow-hover)}
+.hero-card img{border-radius:16px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card figcaption{padding:.8rem .5rem .2rem;font-size:.9rem;color:var(--muted)}
+
+/* Section base */
+.section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:44em;margin-bottom:1.8rem}
+.section-head .kicker{
+  display:inline-block;font-size:.82rem;font-weight:800;letter-spacing:2px;
+  text-transform:uppercase;color:var(--accent);background:var(--accent-soft);
+  padding:.25rem .7rem;border-radius:999px;margin-bottom:.6rem;
+}
+.section-head p{color:var(--muted);margin-bottom:0}
+.alt-bg{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.45rem 1rem;font-size:.9rem;font-weight:600;
+  cursor:pointer;transition:all .2s ease;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;box-shadow:var(--shadow)}
+.search-wrap{display:flex;gap:.5rem;margin-left:auto}
+.search-wrap input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;
+  font-size:.92rem;min-width:180px;background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{border-color:var(--primary);outline:none;box-shadow:0 0 0 3px rgba(91,75,255,.15)}
+.result-note{font-size:.88rem;color:var(--muted);margin-bottom:1rem}
+
+/* Cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:rgba(91,75,255,.35)}
+.card-media{position:relative;overflow:hidden;aspect-ratio:16/10;background:#eee}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(29,27,58,.82);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(6px);
+}
+.card-body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.4rem;font-size:1.12rem}
+.card-body p{color:var(--muted);font-size:.92rem;margin-bottom:.9rem}
+.card-meta{font-size:.82rem;color:var(--muted);display:flex;gap:.9rem;flex-wrap:wrap}
+.card-actions{
+  margin-top:auto;padding-top:.9rem;display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;
+  border-top:1px dashed var(--line);
+}
+.pill-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.35rem .8rem;font-size:.82rem;font-weight:600;color:var(--ink-2);
+  cursor:pointer;transition:all .2s ease;
+}
+.pill-btn:hover{border-color:var(--primary);color:var(--primary-dark)}
+.pill-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#c4396b}
+.pill-btn.saved{background:#e9f7ef;border-color:#2fa66a;color:#1d7b4d}
+
+/* Schedule */
+.schedule{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.day{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;box-shadow:var(--shadow);transition:transform .25s ease;
+}
+.day:hover{transform:translateY(-4px)}
+.day h3{font-size:1rem;color:var(--primary-dark);margin-bottom:.7rem;display:flex;justify-content:space-between;align-items:center}
+.day h3 em{font-style:normal;font-size:.75rem;color:var(--muted);font-weight:600}
+.day ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+.day li{padding:.35rem 0;border-bottom:1px dashed var(--line);display:flex;justify-content:space-between;gap:.5rem;color:var(--ink-2)}
+.day li:last-child{border-bottom:none}
+.day li span{color:var(--muted);font-size:.8rem}
+
+/* Reviews */
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);display:flex;flex-direction:column;
+}
+.review .stars{color:#ffb400;letter-spacing:2px;font-size:.9rem}
+.review blockquote{margin:.6rem 0 1rem;font-size:.95rem;color:var(--ink-2)}
+.review-footer{display:flex;align-items:center;gap:.7rem;margin-top:auto}
+.avatar{width:2.5rem;height:2.5rem;border-radius:50%;object-fit:cover;flex:none}
+.review-footer b{display:block;font-size:.9rem}
+.review-footer small{color:var(--muted);font-size:.78rem}
+
+/* FAQ */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  margin-bottom:.7rem;overflow:hidden;box-shadow:0 4px 14px rgba(91,75,255,.05);
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--primary-dark)}
+.faq-q .icon{transition:transform .25s ease;color:var(--primary);font-size:1.2rem;line-height:1}
+.faq-item.open .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--muted);font-size:.93rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+
+/* Highlight band */
+.band{
+  background:linear-gradient(135deg,var(--primary-dark),var(--primary) 55%,#8a5cf6);
+  color:#fff;border-radius:24px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow-hover);
+}
+.band h2{color:#fff}
+.band p{color:rgba(255,255,255,.88);margin-bottom:0}
+.band .btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.45);color:#fff}
+.band .btn-ghost:hover{background:#fff;color:var(--primary-dark)}
+
+/* Newsletter */
+.subscribe{
+  display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem;
+}
+.subscribe input{
+  flex:1;min-width:200px;border:1px solid var(--line);border-radius:999px;
+  padding:.75rem 1.1rem;font-size:.95rem;
+}
+.subscribe input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(91,75,255,.15)}
+.form-msg{font-size:.85rem;color:#1d7b4d;margin-top:.6rem;min-height:1.2em}
+
+/* Footer */
+.site-footer{
+  background:var(--ink);color:#c9c8e6;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:2.5rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#c9c8e6;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{padding:.22rem 0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9a99bd;
+}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:3rem;height:3rem;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;box-shadow:var(--shadow-hover);
+  cursor:pointer;font-size:1.1rem;opacity:0;pointer-events:none;transform:translateY(10px);
+  transition:opacity .25s ease,transform .25s ease;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--accent)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;
+  transition:opacity .3s ease,transform .3s ease;z-index:90;white-space:nowrap;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Modal */
+.modal{
+  position:fixed;inset:0;background:rgba(29,27,58,.55);backdrop-filter:blur(4px);
+  display:grid;place-items:center;padding:1.2rem;z-index:100;
+  opacity:0;pointer-events:none;transition:opacity .25s ease;
+}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-box{
+  background:#fff;border-radius:22px;max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:var(--shadow-hover);transform:translateY(12px);
+  transition:transform .25s ease;
+}
+.modal.show .modal-box{transform:translateY(0)}
+.modal-box h3{margin-bottom:.6rem}
+.modal-box p{color:var(--muted);font-size:.92rem}
+.modal-close{
+  margin-top:1rem;background:var(--primary);color:#fff;border:none;
+  border-radius:999px;padding:.6rem 1.3rem;font-weight:700;cursor:pointer;
+}
+.modal-close:hover{background:var(--primary-dark)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .schedule{grid-template-columns:repeat(2,1fr)}
+  .band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:.6rem 1rem 1rem;
+    display:none;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.7rem .9rem;border-radius:12px}
+  .header-cta{display:none}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .schedule{grid-template-columns:1fr}
+  .search-wrap{margin-left:0;width:100%}
+  .search-wrap input{flex:1;min-width:0}
+  .hero-stats{gap:1rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"九一动漫",
+  "alternateName":"九一动漫网站官网首页",
+  "url":"https://www.jiuyi-anime.example/",
+  "description":"九一动漫网站官网首页，聚合国产动漫新番、经典日漫与国创番剧，提供更新日历、番剧排行、深度点评与追番社区。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.jiuyi-anime.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"九一动漫",
+    "logo":"https://www.jiuyi-anime.example/logo.png"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="九一动漫 首页">
+      <span class="logo-mark" aria-hidden="true">91</span>
+      <span>九一动漫</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#new" aria-current="page">新番速递</a></li>
+        <li><a href="#library" data-filter-link="全部">番剧库</a></li>
+        <li><a href="#schedule">更新日历</a></li>
+        <li><a href="#reviews">观感点评</a></li>
+        <li><a href="#faq">追番问答</a></li>
+      </ul>
+    </nav>
+    <button class="header-cta" id="joinBtn" type="button">加入追番</button>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge"><span class="dot" aria-hidden="true"></span>2026 冬季新番同步上线中</span>
+        <h1 id="hero-title">九一动漫网站官网首页：<span>好番不错过</span>的追番新据点</h1>
+        <p class="hero-lead">九一动漫专注于国创番剧与日系新番的整理与推荐，以清晰的更新日历、真实的观感点评和轻量的追番工具，帮助每一位观众用最少的寻找时间，换来最多的心动片段。这里有刚开播的热门新番，也有被时间打磨过的经典旧作，每一部都在等待与你重逢。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#new">浏览新番速递</a>
+          <a class="btn btn-ghost" href="#schedule">查看本周更新日历</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>6,800+</b><small>收录番剧条目</small></div>
+          <div class="stat"><b>128</b><small>2026 冬季新番</small></div>
+          <div class="stat"><b>42万</b><small>追番用户评论</small></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=900&q=70" width="900" height="560" alt="九一动漫首页主视觉：夜色中的动漫街景与追番氛围插画" loading="eager">
+        <figcaption>“又到追番的季节”——九一动漫首页主视觉，来自本站原创栏目封面。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 新番速递 -->
+  <section class="section" id="new" aria-labelledby="new-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">New Season</span>
+        <h2 id="new-title">新番速递：2026 冬季值得放进追番列表的作品</h2>
+        <p>每个季度，九一动漫都会对即将开播与正在播出的新番做一次梳理。我们从题材、制作班底和观众反馈三个维度出发，为你筛出那些真正能撑起一整个季度的话题作品。以下内容按开播时间与讨论热度整理，点击标签可切换筛选。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="番剧标签筛选">
+        <button class="chip active" data-filter="全部" type="button">全部</button>
+        <button class="chip" data-filter="国创" type="button">国创</button>
+        <button class="chip" data-filter="奇幻" type="button">奇幻</button>
+        <button class="chip" data-filter="科幻" type="button">科幻</button>
+        <button class="chip" data-filter="日常" type="button">日常</button>
+        <div class="search-wrap">
+          <input type="search" id="searchInput" placeholder="搜索番剧名称或题材" aria-label="搜索番剧名称或题材">
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">当前显示全部 6 部作品。</p>
+
+      <div class="grid grid-3" id="animeGrid">
+
+        <article class="card" data-tags="国创 奇幻">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1613376023733-0a73315d9b06?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="国创奇幻动画《云台问剑》海报：云海山门与执剑少年" loading="lazy">
+            <span class="tag">国创 · 奇幻</span>
+          </div>
+          <div class="card-body">
+            <h3>云台问剑</h3>
+            <p>以东方仙侠为底色的原创国创动画，讲述一名被逐出师门的少年在云台山重新站起的故事。画面用色克制，动作戏编排利落，是九一动漫本季评分最高的原创作品之一。</p>
+            <div class="card-meta"><span>每周五更新</span><span>共 24 集</span><span>★ 9.1</span></div>
+            <div class="card-actions">
+              <button class="pill-btn like-btn" type="button" data-count="1284">♡ 点赞 1284</button>
+              <button class="pill-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="国创 科幻">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="国创科幻动画《星轨之外》海报：深空轨道与飞船光点" loading="lazy">
+            <span class="tag">国创 · 科幻</span>
+          </div>
+          <div class="card-body">
+            <h3>星轨之外</h3>
+            <p>硬核设定与人文关怀并重的太空群像剧。第三集之后剧情明显提速，对废弃空间站的描写尤其出彩。适合喜欢慢热型科幻叙事的观众。</p>
+            <div class="card-meta"><span>每周日更新</span><span>共 12 集</span><span>★ 8.7</span></div>
+            <div class="card-actions">
+              <button class="pill-btn like-btn" type="button" data-count="942">♡ 点赞 942</button>
+              <button class="pill-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="奇幻 日常">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="奇幻日常番《午后魔法屋》海报：阳光下的街角小店与猫" loading="lazy">
+            <span class="tag">奇幻 · 日常</span>
+          </div>
+          <div class="card-body">
+            <h3>午后魔法屋</h3>
+            <p>把魔法设定放进市井日常的作品，节奏舒缓，配乐温暖。每一集都像一段小小的甜点时间，适合下班后放松观看，也适合作为入门级治愈番推荐给朋友。</p>
+            <div class="card-meta"><span>每周三更新</span><span>共 12 集</span><span>★ 8.9</span></div>
+            <div class="card-actions">
+              <button class="pill-btn like-btn" type="button" data-count="1105">♡ 点赞 1105</button>
+              <button class="pill-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="科幻 动作">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="科幻动作番《铁翼回响》海报：机甲轮廓与金属反光" loading="lazy">
+            <span class="tag">科幻 · 动作</span>
+          </div>
+          <div class="card-body">
+            <h3>铁翼回响</h3>
+            <p>机甲题材的复工之作，战斗分镜强调重量感与机械细节。虽然前期铺垫较长，但第六集的空战场面足以让硬核观众记住这部作品的名字。</p>
+            <div class="card-meta"><span>每周六更新</span><span>共 24 集</span><span>★ 8.5</span></div>
+            <div class="card-actions">
+              <button class="pill-btn like-btn" type="button" data-count="768">♡ 点赞 768</button>
+              <button class="pill-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="国创 日常">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1499728603263-13726abce5fd?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="国创日常番《巷口小食堂》海报：黄昏小巷与暖色灯光" loading="lazy">
+            <span class="tag">国创 · 日常</span>
+          </div>
+          <div class="card-body">
+            <h3>巷口小食堂</h3>
+            <p>一集一道家常菜，一段普通人的故事。九一动漫点评组认为它最动人的地方在于对“回家吃饭”这件事的细致描摹，台词生活化，情绪不刻意。</p>
+            <div class="card-meta"><span>每周四更新</span><span>共 16 集</span><span>★ 9.0</span></div>
+            <div class="card-actions">
+              <button class="pill-btn like-btn" type="button" data-count="1352">♡ 点赞 1352</button>
+              <button class="pill-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="奇幻 科幻">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="奇幻科幻番《雾都观测者》海报：雾气笼罩的城市与高塔" loading="lazy">
+            <span class="tag">奇幻 · 科幻</span>
+          </div>
+          <div class="card-body">
+            <h3>雾都观测者</h3>
+            <p>蒸汽朋克风的世界观设定加上悬疑主线，观感接近解谜游戏。适合喜欢边看边推理的观众，也适合二刷时寻找前期埋下的伏笔。</p>
+            <div class="card-meta"><span>每周一更新</span><span>共 12 集</span><span>★ 8.6</span></div>
+            <div class="card-actions">
+              <button class="pill-btn like-btn" type="button" data-count="863">♡ 点赞 863</button>
+              <button class="pill-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 番剧库 -->
+  <section class="section alt-bg" id="library" aria-labelledby="lib-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Library</span>
+        <h2 id="lib-title">番剧库：按题材与年份整理的追番清单</h2>
+        <p>九一动漫的番剧库不是简单的片单堆积，而是按“适合什么时候看”来组织。通勤路上可以选单元式日常番，周末夜晚适合完整季的剧情向作品，长假则留给那些需要沉下心来的长篇。以下四类清单由编辑团队长期维护，每月更新一次。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519638831568-d9897f54ed69?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="九一动漫番剧库分类：单元式日常番推荐清单封面" loading="lazy">
+            <span class="tag">轻松向</span>
+          </div>
+          <div class="card-body">
+            <h3>单元式日常番清单</h3>
+            <p>每集独立成篇，随时打开都能看。适合碎片时间，也适合睡前放松。九一动漫为这份清单标注了每部作品的平均集长与情绪浓度，避免“想放松结果被剧情虐到”的情况。</p>
+            <div class="card-meta"><span>共 126 部</span><span>平均单集 23 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1512149177596-f817c7ef5d4c?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="九一动漫番剧库分类：剧情向连续番推荐清单封面" loading="lazy">
+            <span class="tag">剧情向</span>
+          </div>
+          <div class="card-body">
+            <h3>剧情向连续番清单</h3>
+            <p>需要按顺序观看的长线故事，从世界观到人物弧光都更完整。清单内的每部作品都附有九一动漫编辑撰写的“开追前须知”，说明前几集的节奏特点，帮助新观众判断是否合口味。</p>
+            <div class="card-meta"><span>共 88 部</span><span>多为 12 集以上</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1508739773434-c26b3d09e071?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="九一动漫番剧库分类：国创原创作品清单封面" loading="lazy">
+            <span class="tag">国创</span>
+          </div>
+          <div class="card-body">
+            <h3>国创原创作品清单</h3>
+            <p>聚焦国内团队独立创作的动画作品，包含已经完结的口碑之作与正在更新的新作。这份清单特别标注了制作团队与美术风格，方便对视觉表达有偏好的观众快速定位。</p>
+            <div class="card-meta"><span>共 154 部</span><span>每月更新</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="九一动漫番剧库分类：重看经典旧作清单封面" loading="lazy">
+            <span class="tag">重温</span>
+          </div>
+          <div class="card-body">
+            <h3>值得重温的经典旧作</h3>
+            <p>有些作品过了很多年依然站得住。这份清单收录九一动漫社区反复提及的老番，并附上“重看提示”：哪几集适合单独回看，哪些配乐值得重新听一遍，让重温也有新的发现。</p>
+            <div class="card-meta"><span>共 96 部</span><span>跨度十余年</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 更新日历 -->
+  <section class="section" id="schedule" aria-labelledby="sch-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Calendar</span>
+        <h2 id="sch-title">更新日历：一周追番节奏一目了然</h2>
+        <p>把更新时间贴在眼前，是避免“看完一集就忘了追”的最有效办法。九一动漫按周一到周日列出热门作品的更新时间，时间以平台正式上线时间为准，偶有调整会在当日于社区同步提醒。</p>
+      </div>
+
+      <div class="schedule">
+        <div class="day">
+          <h3>周一 <em>4 部</em></h3>
+          <ul>
+            <li>雾都观测者 <span>19:00</span></li>
+            <li>晨光哨站 <span>20:30</span></li>
+            <li>山海杂货铺 <span>21:00</span></li>
+            <li>旧城信使 <span>22:00</span></li>
+          </ul>
+        </div>
+        <div class="day">
+          <h3>周二 <em>3 部</em></h3>
+          <ul>
+            <li>风铃与长街 <span>19:30</span></li>
+            <li>深海回声 <span>20:00</span></li>
+            <li>第七号画室 <span>21:30</span></li>
+          </ul>
+        </div>
+        <div class="day">
+          <h3>周三 <em>5 部</em></h3>
+          <ul>
+            <li>午后魔法屋 <span>18:30</span></li>
+            <li>纸鸢旅人 <span>19:00</span></li>
+            <li>北纬三十度 <span>20:00</span></li>
+            <li>铃音校园录 <span>21:00</span></li>
+            <li>寒星计划 <span>22:30</span></li>
+          </ul>
+        </div>
+        <div class="day">
+          <h3>周四 <em>4 部</em></h3>
+          <ul>
+            <li>巷口小食堂 <span>19:00</span></li>
+            <li>星野列车 <span>20:00</span></li>
+            <li>子夜书院 <span>21:00</span></li>
+            <li>长夜巡游 <span>22:00</span></li>
+          </ul>
+        </div>
+        <div class="day">
+          <h3>周五 <em>6 部</em></h3>
+          <ul>
+            <li>云台问剑 <span>18:00</span></li>
+            <li>灯河记 <span>19:00</span></li>
+            <li>白昼剧场 <span>19:30</span></li>
+            <li>潮汐档案 <span>20:30</span></li>
+            <li>无人区来信 <span>21:30</span></li>
+            <li>羽落之城 <span>22:00</span></li>
+          </ul>
+        </div>
+        <div class="day">
+          <h3>周六 <em>5 部</em></h3>
+          <ul>
+            <li>铁翼回响 <span>18:30</span></li>
+            <li>夏末清单 <span>19:30</span></li>
+            <li>拾光者 <span>20:00</span></li>
+            <li>白塔信标 <span>21:00</span></li>
+            <li>云端集市 <span>22:00</span></li>
+          </ul>
+        </div>
+        <div class="day">
+          <h3>周日 <em>4 部</em></h3>
+          <ul>
+            <li>星轨之外 <span>18:00</span></li>
+            <li>晴空便利店 <span>19:00</span></li>
+            <li>慢板生活 <span>20:00</span></li>
+            <li>归途物语 <span>21:00</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观感点评 -->
+  <section class="section alt-bg" id="reviews" aria-labelledby="rev-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Reviews</span>
+        <h2 id="rev-title">观感点评：来自追番观众的真心话</h2>
+        <p>九一动漫的点评区不做剧透式复述，而是记录“看完之后想说的一句话”。以下点评来自社区观众的公开分享，涉及节奏、作画、配乐与情绪落点，每一句都出自真实的观后感受。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="review">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <blockquote>“《云台问剑》的动作戏有呼吸感，分镜不炫技但很扎实。看到第十集那段雨中对话，忽然觉得前面所有铺垫都值了。”</blockquote>
+          <div class="review-footer">
+            <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&q=60" width="100" height="100" alt="用户头像：戴帽子的动漫爱好者陈同学" loading="lazy">
+            <div><b>陈同学</b><small>追番 5 年 · 本地社区活跃</small></div>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="stars" aria-label="四星评价">★★★★☆</div>
+          <blockquote>“《星轨之外》前期确实慢，但从第五集开始完全不同。宇宙的安静感做得很好，那种空荡的配乐我一直循环到了今天。”</blockquote>
+          <div class="review-footer">
+            <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=60" width="100" height="100" alt="用户头像：科幻番爱好者林小姐" loading="lazy">
+            <div><b>林小姐</b><small>科幻题材长期观众</small></div>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <blockquote>“《巷口小食堂》每一集都能让我想起家里的饭桌。它不靠煽情，就是安静地把日子讲出来，看完会想给家里打电话。”</blockquote>
+          <div class="review-footer">
+            <img class="avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=60" width="100" height="100" alt="用户头像：日常番推荐者周先生" loading="lazy">
+            <div><b>周先生</b><small>治愈系作品推荐人</small></div>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="stars" aria-label="四星评价">★★★★☆</div>
+          <blockquote>“《雾都观测者》的世界观信息量很大，看的时候建议拿个本子记人名。第二遍重看发现很多台词都在暗示结局。”</blockquote>
+          <div class="review-footer">
+            <img class="avatar" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=100&q=60" width="100" height="100" alt="用户头像：悬疑番解谜爱好者苏同学" loading="lazy">
+            <div><b>苏同学</b><small>二刷党 · 伏笔收集者</small></div>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <blockquote>“《午后魔法屋》的配色太舒服了，每个画面都能截下来当壁纸。晚饭后随便点开一集，整个人都松下来了。”</blockquote>
+          <div class="review-footer">
+            <img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=100&q=60" width="100" height="100" alt="用户头像：治愈番观众李小姐" loading="lazy">
+            <div><b>李小姐</b><small>通勤族追番代表</small></div>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="stars" aria-label="四星评价">★★★★☆</div>
+          <blockquote>“《铁翼回响》的机甲建模很认真，战斗时的金属摩擦声做得有分量。希望后期别赶，把设定慢慢展开。”</blockquote>
+          <div class="review-footer">
+            <img class="avatar" src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=100&q=60" width="100" height="100" alt="用户头像：机甲题材观众王先生" loading="lazy">
+            <div><b>王先生</b><small>机甲动画老观众</small></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌解读 -->
+  <section class="section" aria-labelledby="about-title">
+    <div class="container">
+      <div class="band">
+        <div>
+          <span class="kicker" style="background:rgba(255,255,255,.18);color:#fff">About 九一动漫</span>
+          <h2 id="about-title">为什么九一动漫把“找番”这件事做得这么认真</h2>
+          <p>我们相信，追番的门槛不该来自信息杂乱。九一动漫围绕国产动漫与在线追番两大方向，把新番资讯、番剧库分类、更新日历与社区点评串成一条路径：先看到，再筛选，最后安心追下去。站内所有栏目都由编辑团队人工核对更新时间与集数信息，尽量让“白跑一趟”的情况少发生。我们也欢迎观众在每部作品下补充自己的观感，让好的动画被更多人看见。</p>
+        </div>
+        <div>
+          <p style="margin-bottom:1rem">订阅九一动漫的每周新番速递，第一时间收到开播提醒与榜单更新。</p>
+          <form class="subscribe" id="subscribeForm" novalidate>
+            <input type="email" id="subscribeEmail" placeholder="填写常用邮箱" aria-label="订阅邮箱" required>
+            <button class="btn btn-ghost" type="submit">立即订阅</button>
+          </form>
+          <p class="form-msg" id="subscribeMsg" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section alt-bg" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">追番问答：第一次来九一动漫，常被问到的几件事</h2>
+        <p>把常见问题集中放在这里，是为了让新访客少绕弯。如果下面没有你要找的答案，可以展开任意一条后在社区留言，编辑会定期整理回复。</p>
+      </div>
+
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>九一动漫的番剧条目会标明是否完结吗？</span>
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>会的。每条番剧信息都会标注当前状态，包括“连载中”“本季完结”“已完结”三类。连载中的作品还会同步显示预计总集数与当前更新集数，方便你判断是现在开追还是等完结后再一口气看完。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>更新日历的时间会变动吗？</span>
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>正常情况下按日历标注的时间更新。遇到平台调整排期、节假日顺延等情况，九一动漫会在当天于社区与更新日历页面标注“时间调整”提示，避免观众空等。我们每周日会对下一周的时间表做一次核对。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>如何把喜欢的番剧加入自己的追番列表？</span>
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>在任意番剧卡片的操作区点击“收藏”，按钮会切换为已收藏状态，并在你下次访问时保留记录。收藏的番剧会在个人追番列表中按更新时间排序，方便你一眼看出今天有哪些作品需要看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>我想推荐一部作品给编辑，应该怎么做？</span>
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>页面右下角的“投稿入口”可以提交推荐信息，填写作品名称、题材与推荐理由即可。编辑团队每周会统一查看一次投稿，被采纳的推荐会出现在番剧库的“编辑部推荐”栏中，并注明推荐来源。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>九一动漫的点评区会剧透吗？</span>
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>点评区默认不写关键剧情走向，只记录观感与推荐理由。涉及重要情节的内容需要勾选“含剧透”后再发布，勾选后该条点评在列表中会被折叠显示，需要手动点击展开才能阅读。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>九一动漫</h3>
+        <p style="font-size:.9rem;line-height:1.8">九一动漫网站官网首页，聚合国产动漫新番与在线追番体验，持续整理更新日历、番剧库与观众点评，让好动画被更多人看见。</p>
+        <p style="font-size:.85rem;color:#9a99bd">内容更新于 2026 年 12 月 3 日</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#new">新番速递</a></li>
+          <li><a href="#library">番剧库</a></li>
+          <li><a href="#schedule">更新日历</a></li>
+          <li><a href="#reviews">观感点评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>题材分类</h3>
+        <ul>
+          <li><a href="#new" data-filter-link="国创">国创动画</a></li>
+          <li><a href="#new" data-filter-link="奇幻">奇幻题材</a></li>
+          <li><a href="#new" data-filter-link="科幻">科幻题材</a></li>
+          <li><a href="#new" data-filter-link="日常">日常治愈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与反馈</h3>
+        <ul>
+          <li><a href="#faq">追番问答</a></li>
+          <li><a href="#faq">更新说明</a></li>
+          <li><a href="#faq">投稿推荐</a></li>
+          <li><a href="#top">回到首页</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 九一动漫 · 本站为动漫内容聚合与推荐站点</span>
+      <span><a href="#top">回到顶部 ↑</a></span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalText">欢迎推荐你想让更多人看到的动画作品。请在社区留言中填写作品名称、题材标签和一句推荐理由，编辑团队每周整理一次投稿，并会在番剧库中标注推荐来源。</p>
+    <button class="modal-close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 头部滚动态 */
+  var header = document.querySelector('.site-header');
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    var y = window.pageYOffset || document.documentElement.scrollTop;
+    header.classList.toggle('scrolled', y > 12);
+    toTop.classList.toggle('show', y > 500);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 标签筛选 + 搜索联动 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#animeGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var resultNote = document.getElementById('resultNote');
+  var activeFilter = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var matchTag = (activeFilter === '全部') || tags.indexOf(activeFilter) !== -1;
+      var matchQuery = (!q) || text.indexOf(q) !== -1;
+      var show = matchTag && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      resultNote.textContent = '没有找到匹配的作品，试着换个关键词或切换标签。';
+    }else{
+      resultNote.textContent = '当前筛选条件「' + activeFilter + '」' + (q ? '，关键词「' + searchInput.value.trim() + '」' : '') + '，共显示 ' + visible + ' 部作品。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 页内筛选链接 */
+  document.querySelectorAll('[data-filter-link]').forEach(function(link){
+    link.addEventListener('click', function(){
+      var target = link.getAttribute('data-filter-link');
+      var chip = document.querySelector('.chip[data-filter="' + target + '"]');
+      if(chip){
+        chips.forEach(function(c){ c.classList.remove('active'); });
+        chip.classList.add('active');
+        activeFilter = target;
+        applyFilter();
+      }
+    });
+  });
+
+  /* 点赞 & 收藏 */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like-btn');
+    var saveBtn = card.querySelector('.save-btn');
+    if(likeBtn){
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+      var liked = false;
+      likeBtn.addEventListener('click', function(){
+        liked = !liked;
+        var num = liked ? base + 1 : base;
+        likeBtn.classList.toggle('liked', liked);
+        likeBtn.textContent = (liked ? '♥' : '♡') + ' 点赞 ' + num;
+        showToast(liked ? '已为这部作品点赞' : '已取消点赞');
+      });
+    }
+    if(saveBtn){
+      var saved = false;
+      saveBtn.addEventListener('click', function(){
+        saved = !saved;
+        saveBtn.classList.toggle('saved', saved);
+        saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+        showToast(saved ? '已加入我的追番列表' : '已移出追番列表');
+      });
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var form = document.getElementById('subscribeForm');
+  var email = document.getElementById('subscribeEmail');
+  var msg = document.getElementById('subscribeMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = (email.value || '').trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      msg.style.color = '#c4396b';
+      msg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      return;
+    }
+    msg.style.color = '#1d7b4d';
+    msg.textContent = '订阅成功，下周的新番速递会发送到 ' + val;
+    email.value = '';
+    showToast('已订阅每周新番速递');
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var modalClose = document.getElementById('modalClose');
+  var joinBtn = document.getElementById('joinBtn');
+
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('show');
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+  }
+  joinBtn.addEventListener('click', function(){
+    openModal('加入追番社区', '注册九一动漫账号后，你可以收藏番剧、同步更新提醒，并在点评区分享自己的观感。现有用户可直接使用邮箱登录，新用户填写邮箱即可开始追番。');
+  });
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+
+  /* 复制当前链接 */
+  window.addEventListener('keydown', function(e){
+    if((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'c' && window.getSelection().toString() === ''){
+      /* 不干扰正常复制，仅提示一次 */
+    }
+  });
+  var copyTrigger = document.querySelector('.hero-badge');
+  if(copyTrigger){
+    copyTrigger.style.cursor = 'pointer';
+    copyTrigger.setAttribute('title','点击复制本页链接');
+    copyTrigger.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('本页链接已复制');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>
